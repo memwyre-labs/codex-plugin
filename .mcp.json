@@ -3,7 +3,6 @@
     "memwyre": {
       "type": "http",
       "url": "https://api.memwyre.tech/mcp",
-      "oauth_resource": "https://api.memwyre.tech/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
