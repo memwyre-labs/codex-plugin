@@ -3,7 +3,7 @@
   "version": "1.1.0",
   "description": "Persistent cross-session memory, semantic search, and workspace knowledge layer for OpenAI Codex via remote Streamable HTTP MCP and Agent Skills.",
   "author": {
-    "name": "Memwyre",
+    "name": "Himansh Shivhare",
     "email": "support@memwyre.tech",
     "url": "https://memwyre.tech"
   },
@@ -24,7 +24,7 @@
     "displayName": "Memwyre",
     "shortDescription": "Persistent memory and knowledge retrieval across Codex sessions and AI tools.",
     "longDescription": "Memwyre gives OpenAI Codex persistent workspace memory. Search past architectural decisions, fetch uploaded documents, approve Inbox captures, and save durable engineering conventions directly to your Memwyre Vault over OAuth 2.1 Streamable HTTP MCP.",
-    "developerName": "Memwyre",
+    "developerName": "Himansh Shivhare",
     "category": "Productivity",
     "capabilities": [
       "Read",
