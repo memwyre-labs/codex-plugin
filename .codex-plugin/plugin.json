@@ -1,0 +1,45 @@
+{
+  "name": "memwyre",
+  "version": "1.1.0",
+  "description": "Persistent cross-session memory, semantic search, and workspace knowledge layer for OpenAI Codex via remote Streamable HTTP MCP and Agent Skills.",
+  "author": {
+    "name": "Memwyre",
+    "email": "support@memwyre.tech",
+    "url": "https://memwyre.tech"
+  },
+  "homepage": "https://memwyre.tech",
+  "repository": "https://github.com/memwyre-labs/codex-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "memory",
+    "knowledge-base",
+    "persistent-memory",
+    "context",
+    "mcp",
+    "rag"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Memwyre",
+    "shortDescription": "Persistent memory and knowledge retrieval across Codex sessions and AI tools.",
+    "longDescription": "Memwyre gives OpenAI Codex persistent workspace memory. Search past architectural decisions, fetch uploaded documents, approve Inbox captures, and save durable engineering conventions directly to your Memwyre Vault over OAuth 2.1 Streamable HTTP MCP.",
+    "developerName": "Memwyre",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://memwyre.tech",
+    "privacyPolicyURL": "https://memwyre.tech/privacy",
+    "termsOfServiceURL": "https://memwyre.tech/terms",
+    "defaultPrompt": [
+      "Search Memwyre for past architectural decisions and conventions in this repository",
+      "Save this finalized API contract decision to my Memwyre Vault",
+      "Review pending memories in my Memwyre Inbox"
+    ],
+    "brandColor": "#4F46E5",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@memwyre/codex-plugin",
+  "version": "1.1.0",
+  "description": "Official Memwyre plugin for OpenAI Codex (remote OAuth 2.1 Streamable HTTP MCP + Agent Skills).",
+  "private": false,
+  "files": [
+    ".codex-plugin",
+    ".agents",
+    ".mcp.json",
+    "skills",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "openai",
+    "plugin",
+    "mcp",
+    "memwyre",
+    "memory",
+    "skills"
+  ],
+  "author": "Memwyre <support@memwyre.tech>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/memwyre-labs/codex-plugin.git"
+  }
+}
