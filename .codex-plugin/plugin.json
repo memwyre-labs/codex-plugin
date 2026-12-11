@@ -22,7 +22,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Memwyre",
-    "shortDescription": "Persistent memory and knowledge retrieval across Codex sessions and AI tools.",
+    "shortDescription": "Persistent memory for agents",
     "longDescription": "Memwyre gives OpenAI Codex persistent workspace memory. Search past architectural decisions, fetch uploaded documents, approve Inbox captures, and save durable engineering conventions directly to your Memwyre Vault over OAuth 2.1 Streamable HTTP MCP.",
     "developerName": "Himansh Shivhare",
     "category": "Productivity",
@@ -31,6 +31,7 @@
       "Write"
     ],
     "websiteURL": "https://memwyre.tech",
+    "supportURL": "https://memwyre.tech/support",
     "privacyPolicyURL": "https://memwyre.tech/privacy",
     "termsOfServiceURL": "https://memwyre.tech/terms",
     "defaultPrompt": [

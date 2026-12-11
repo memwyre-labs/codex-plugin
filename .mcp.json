@@ -2,7 +2,21 @@
   "mcpServers": {
     "memwyre": {
       "type": "http",
-      "url": "https://api.memwyre.tech/mcp"
+      "url": "https://api.memwyre.tech/mcp",
+      "oauth_resource": "https://api.memwyre.tech/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://clerk.memwyre.tech/oauth/authorize",
+            "tokenUrl": "https://clerk.memwyre.tech/oauth/token",
+            "resource": "https://api.memwyre.tech/mcp",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
     }
   }
 }
