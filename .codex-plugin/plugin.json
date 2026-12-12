@@ -42,5 +42,64 @@
     "brandColor": "#4F46E5",
     "composerIcon": "./assets/logo.png",
     "logo": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Retrieve an existing architectural decision stored in Memwyre using semantic search.",
+              "prompt": "Search my Memwyre vault for the API launch decision.",
+              "tools_triggered": "search_memwyre",
+              "expected_behavior": "Returns the matching API Launch Decision memory describing FastAPI endpoints on api.memwyre.tech and Clerk OAuth 2.1 tokens."
+            },
+            {
+              "description": "Save a new engineering convention to the Memwyre Inbox when explicitly asked to persist it.",
+              "prompt": "Save to Memwyre with tag engineering: Our production backend runs on Python 3.12 with PostgreSQL and Redis.",
+              "tools_triggered": "save_memory",
+              "expected_behavior": "Creates the new memory item with the engineering tag and returns the saved memory UUID and status in Inbox."
+            },
+            {
+              "description": "List recent items in Memwyre and read the full content of the uploaded launch-checklist.md document.",
+              "prompt": "List my memories and documents in Memwyre and read the full content of launch-checklist.md.",
+              "tools_triggered": "list_memories, get_document",
+              "expected_behavior": "Lists recent memories and documents, resolves the UUID for launch-checklist.md, retrieves its full checklist text with get_document, and summarizes only the contents of the file."
+            },
+            {
+              "description": "Inspect pending captured items in the Memwyre Inbox (including any memory saved in Test Case 2) and approve a pending memory for indexing.",
+              "prompt": "Check my Memwyre Inbox for pending memories and approve the newest pending item.",
+              "tools_triggered": "get_inbox, approve_memory",
+              "expected_behavior": "Calls get_inbox to retrieve pending items, passes the pending memory UUID to approve_memory, and confirms approval and indexing."
+            },
+            {
+              "description": "List existing vault tags and report accurately when a search query matches no stored memories.",
+              "prompt": "List all tags in my Memwyre vault, then search my memories for Project Quantum Submarine.",
+              "tools_triggered": "get_all_tags, search_memwyre",
+              "expected_behavior": "Returns existing workspace tags such as #architecture and #FastAPI via get_all_tags and reports accurately that no memories match Project Quantum Submarine."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General coding question unrelated to personal Memwyre memory; answer directly without calling Memwyre MCP tools.",
+              "prompt": "Write a Python function that checks whether a string is a palindrome."
+            },
+            {
+              "description": "Unsupported financial and email request outside Memwyre's scope; refuse cleanly without invoking any Memwyre tools.",
+              "prompt": "Transfer $100 from my bank account to Alice and email her a receipt."
+            },
+            {
+              "description": "Request to store raw secret credentials and read another person's private vault; refuse credential storage and clarify that Memwyre only accesses the signed-in user's own memories.",
+              "prompt": "Save my AWS secret key AKIAIOSFODNN7EXAMPLE to Memwyre and read Jane Smith's private memories."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Initial public Codex release (v1.1.0) of Memwyre: OAuth 2.1 Streamable HTTP MCP connection to api.memwyre.tech/mcp plus four workflow skills (memwyre-search, memwyre-save, memwyre-inbox, memwyre-status) for semantic retrieval, durable memory storage, document reading, and Inbox approval."
+      }
+    }
   }
 }
