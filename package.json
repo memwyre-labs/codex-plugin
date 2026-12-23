@@ -1,7 +1,7 @@
 {
   "name": "@memwyre/codex-plugin",
   "version": "1.1.0",
-  "description": "Official Memwyre plugin for ChatGPT and OpenAI Codex (remote OAuth 2.1 Streamable HTTP MCP + Agent Skills).",
+  "description": "Official Memwyre persistent memory plugin (remote OAuth 2.1 Streamable HTTP MCP + Agent Skills).",
   "private": false,
   "files": [
     ".codex-plugin",
@@ -13,12 +13,11 @@
     "LICENSE"
   ],
   "keywords": [
-    "codex",
-    "openai",
+    "memory",
+    "knowledge-base",
     "plugin",
     "mcp",
     "memwyre",
-    "memory",
     "skills"
   ],
   "author": "Memwyre <support@memwyre.tech>",
