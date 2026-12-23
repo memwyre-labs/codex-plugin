@@ -1,7 +1,7 @@
 {
   "name": "memwyre",
-  "version": "1.1.0",
-  "description": "Persistent cross-session memory, semantic search, and workspace knowledge layer for OpenAI Codex via remote Streamable HTTP MCP and Agent Skills.",
+  "version": "1.1.1",
+  "description": "Persistent cross-session memory for ChatGPT and OpenAI Codex via OAuth 2.1 Streamable HTTP MCP. Beyond core memory save/search, Memwyre collects Clerk OAuth profile data (name, email, user ID), records AI client attribution metadata, processes content via third-party AI/vector subprocessors, and logs API usage and diagnostics. See https://memwyre.tech/privacy-policy for full details and deletion controls.",
   "author": {
     "name": "Himansh Shivhare",
     "email": "support@memwyre.tech",
@@ -23,7 +23,7 @@
   "interface": {
     "displayName": "Memwyre",
     "shortDescription": "Persistent memory for agents",
-    "longDescription": "Memwyre gives OpenAI Codex persistent workspace memory. Search past architectural decisions, fetch uploaded documents, approve Inbox captures, and save durable engineering conventions directly to your Memwyre Vault over OAuth 2.1 Streamable HTTP MCP.",
+    "longDescription": "Memwyre gives ChatGPT and OpenAI Codex persistent workspace memory over OAuth 2.1 Streamable HTTP MCP. Search past architectural decisions, fetch uploaded documents, approve Inbox captures, and save durable engineering conventions.\n\nData Practices Beyond Core Save/Search: Signing in via Clerk OAuth 2.1 collects your name, verified email, avatar URL, and Clerk user ID to scope your vault. Saved memories and tool calls record client attribution metadata (client name, OAuth client ID, User-Agent, and workspace name), meter API/token usage against quotas, scan payloads to block raw credentials, and retain minimal operational diagnostic logs. Saved text and queries are processed via API/enterprise endpoints by third-party AI, embedding, reranking, and vector subprocessors (OpenAI/Azure OpenAI, Google Vertex/Gemini, Anthropic, Voyage AI, Pinecone, MongoDB Atlas, PostgreSQL/Supabase). Optional connectors such as Notion sync only authorized pages when connected. Manage, approve, or delete individual memories or your full account anytime at https://app.memwyre.tech/settings.",
     "developerName": "Himansh Shivhare",
     "category": "Productivity",
     "capabilities": [
@@ -31,8 +31,8 @@
       "Write"
     ],
     "websiteURL": "https://memwyre.tech",
-    "supportURL": "https://memwyre.tech/support",
-    "privacyPolicyURL": "https://memwyre.tech/privacy",
+    "supportURL": "https://memwyre.tech/contact",
+    "privacyPolicyURL": "https://memwyre.tech/privacy-policy",
     "termsOfServiceURL": "https://memwyre.tech/terms",
     "defaultPrompt": [
       "Search Memwyre for past architectural decisions and conventions in this repository",
@@ -98,7 +98,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Initial public Codex release (v1.1.0) of Memwyre: OAuth 2.1 Streamable HTTP MCP connection to api.memwyre.tech/mcp plus four workflow skills (memwyre-search, memwyre-save, memwyre-inbox, memwyre-status) for semantic retrieval, durable memory storage, document reading, and Inbox approval."
+        "release_notes": "v1.1.1 update: clearly discloses personal-data practices beyond core memory save/search (Clerk OAuth profile data, AI client attribution metadata, third-party AI/vector subprocessors, optional Notion sync, usage/diagnostic telemetry, and deletion controls), updates legal/support links to canonical URLs, and increments package version to 1.1.1."
       }
     }
   }
