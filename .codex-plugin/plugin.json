@@ -1,6 +1,6 @@
 {
   "name": "memwyre",
-  "version": "1.1.1",
+  "version": "1.1.0",
   "description": "Persistent cross-session memory for ChatGPT and OpenAI Codex via OAuth 2.1 Streamable HTTP MCP. Beyond core memory save/search, Memwyre collects Clerk OAuth profile data (name, email, user ID), records AI client attribution metadata, processes content via third-party AI/vector subprocessors, and logs API usage and diagnostics. See https://memwyre.tech/privacy-policy for full details and deletion controls.",
   "author": {
     "name": "Himansh Shivhare",
@@ -98,7 +98,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "v1.1.1 update: clearly discloses personal-data practices beyond core memory save/search (Clerk OAuth profile data, AI client attribution metadata, third-party AI/vector subprocessors, optional Notion sync, usage/diagnostic telemetry, and deletion controls), updates legal/support links to canonical URLs, and increments package version to 1.1.1."
+        "release_notes": "v1.1.0 update: clearly discloses personal-data practices beyond core memory save/search (Clerk OAuth profile data, AI client attribution metadata, third-party AI/vector subprocessors, optional Notion sync, usage/diagnostic telemetry, and deletion controls) and updates legal/support links to canonical URLs."
       }
     }
   }
